@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+body {
+    background-color: #fff8f6;
+    color: #4a4a4a;
+    text-align: center;
+}
+
+.hero {
+    background: linear-gradient(rgba(255,192,203,0.4), rgba(255,182,193,0.4));
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero h2 {
+    margin-top: 15px;
+    font-weight: normal;
+}
+
+#countdown {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 20px;
+}
+
+.details {
+    background-color: #ffeef2;
+}
+
+.rsvp form {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    background-color: #e75480;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #d63c6c;
+}
+
+footer {
+    padding: 20px;
+    background-color: #f9d6e2;
+}

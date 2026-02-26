@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emma & Liam | Wedding Invitation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Emma & Liam</h1>
+        <p>Are Getting Married</p>
+        <h2>June 20, 2026</h2>
+        <div id="countdown"></div>
+    </section>
+
+    <section class="details">
+        <h2>Wedding Details</h2>
+        <p><strong>Date:</strong> June 20, 2026</p>
+        <p><strong>Time:</strong> 4:00 PM</p>
+        <p><strong>Venue:</strong> Sunset Garden Hall</p>
+        <p><strong>Location:</strong> California, USA</p>
+    </section>
+
+    <section class="rsvp">
+        <h2>RSVP</h2>
+        <form id="rsvpForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <select required>
+                <option value="">Will you attend?</option>
+                <option value="yes">Joyfully Accept</option>
+                <option value="no">Regretfully Decline</option>
+            </select>
+            <button type="submit">Send RSVP</button>
+        </form>
+        <p id="responseMessage"></p>
+    </section>
+
+    <footer>
+        <p>With Love, Emma & Liam</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
